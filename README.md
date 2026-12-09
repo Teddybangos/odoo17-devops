@@ -36,7 +36,7 @@
 
 Ce projet consiste à mettre en place une architecture conteneurisée pour **Odoo 17** avec **PostgreSQL 15**.
 
-L'objectif est de reproduire une approche proche d'un environnement professionnel :
+L'objectif est de reproduire un environnement professionnel :
 
 * séparation des services ;
 * communication entre conteneurs ;
