@@ -81,7 +81,7 @@ Les principaux objectifs sont :
                     ┌──────────────────────┐
                     │      Odoo 17         │
                     │    Container         │
-                    │      odoo17           │
+                    │                      │
                     └──────────┬───────────┘
                                │
                                │ PostgreSQL :5432
